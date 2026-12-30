@@ -12,8 +12,12 @@ from services.response_processor import ResponseProcessor
 from services.stt_services import GroqSTTService
 from services.tts_services import EdgeTTSService
 from services.music_services import MusicStreamService
+import subprocess
 
 app = FastAPI()
+
+print("=== DANH SACH THU VIEN ===")
+print(subprocess.check_output(["pip", "list"]).decode())
 
 # Khởi tạo các services
 stt_service = GroqSTTService()
