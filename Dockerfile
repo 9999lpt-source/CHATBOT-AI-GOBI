@@ -15,6 +15,7 @@ COPY requirements.txt .
 
 # Tiến hành cài đặt chính xác các phiên bản thư viện của ông LPT
 RUN pip install --no-cache-dir -r requirements.txt
+RUN pip list
 
 # Copy toàn bộ code nguồn của project vào container
 COPY . .
